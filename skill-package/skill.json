@@ -1,0 +1,69 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "summary": "Sync your shopping list with Todoist",
+          "examplePhrases": [
+            "my groceries add milk",
+            "my groceries what's on my list",
+            "my groceries remove bread"
+          ],
+          "keywords": [
+            "shopping",
+            "list",
+            "todoist",
+            "groceries"
+          ],
+          "name": "My Groceries",
+          "smallIconUri": "https://via.placeholder.com/108/108",
+          "largeIconUri": "https://via.placeholder.com/512/512",
+          "description": "Easily manage your shopping list with voice commands and sync to Todoist. Add, read, remove, and clear items from your list."
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Sample testing instructions.",
+      "category": "SHOPPING",
+      "distributionCountries": [
+        "US"
+      ]
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "sourceDir": "lambda",
+          "uri": "ask-custom-my-groceries-default"
+        },
+        "interfaces": []
+      }
+    },
+    "manifestVersion": "1.0",
+    "permissions": [],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "en-US": {
+          "privacyPolicyUrl": "https://example.com/privacy",
+          "termsOfUseUrl": "https://example.com/terms"
+        }
+      }
+    },
+    "accountLinking": {
+      "accountLinkingConfig": {
+        "accessTokenScheme": "REQUEST_BODY_CREDENTIALS",
+        "accessTokenUrl": "https://todoist.com/oauth/access_token",
+        "authorizationUrl": "https://todoist.com/oauth/authorize",
+        "clientId": "YOUR_CLIENT_ID",
+        "clientSecret": "YOUR_CLIENT_SECRET",
+        "scopes": [
+          "data:read_write"
+        ],
+        "type": "OAUTH2_AUTHORIZATION_CODE"
+      }
+    }
+  }
+}

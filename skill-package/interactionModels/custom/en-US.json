@@ -1,0 +1,175 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "my groceries",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": [
+            "help",
+            "what can i do",
+            "what can you do"
+          ]
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AddItemIntent",
+          "samples": [
+            "add {item}",
+            "add {item} to my list",
+            "put {item} on my list",
+            "put {item} on the list",
+            "i need {item}",
+            "i need to buy {item}",
+            "add {item} for {dueDate}",
+            "add {item} by {dueDate}"
+          ],
+          "slots": [
+            {
+              "name": "item",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{item}"
+              ]
+            },
+            {
+              "name": "dueDate",
+              "type": "AMAZON.DATE",
+              "samples": [
+                "{dueDate}"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AddMultipleItemsIntent",
+          "samples": [
+            "add {itemOne} and {itemTwo}",
+            "add {itemOne} {itemTwo} and {itemThree}",
+            "i need {itemOne} and {itemTwo}",
+            "put {itemOne} and {itemTwo} on my list",
+            "add {itemOne} and {itemTwo} to the list",
+            "add {itemOne} {itemTwo} and {itemThree} to my list"
+          ],
+          "slots": [
+            {
+              "name": "itemOne",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{itemOne}"
+              ]
+            },
+            {
+              "name": "itemTwo",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{itemTwo}"
+              ]
+            },
+            {
+              "name": "itemThree",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{itemThree}"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ReadListIntent",
+          "samples": [
+            "what's on my list",
+            "what is on my list",
+            "read my list",
+            "what do i need to buy",
+            "what's on the list",
+            "show my list"
+          ]
+        },
+        {
+          "name": "RemoveItemIntent",
+          "samples": [
+            "remove {item}",
+            "remove {item} from my list",
+            "take {item} off my list",
+            "i bought {item}",
+            "i got {item}",
+            "cross off {item}"
+          ],
+          "slots": [
+            {
+              "name": "item",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{item}"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ClearListIntent",
+          "samples": [
+            "clear my list",
+            "clear the list",
+            "empty my list",
+            "delete everything",
+            "start over"
+          ]
+        },
+        {
+          "name": "HelpIntent",
+          "samples": [
+            "help",
+            "what can i do",
+            "what can you do",
+            "how do i use this"
+          ]
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": [
+            "yes",
+            "sure",
+            "ok",
+            "do it",
+            "please do",
+            "yes please"
+          ]
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": [
+            "no",
+            "no thanks",
+            "don't",
+            "don't do it",
+            "stop"
+          ]
+        },
+        {
+          "name": "FallbackIntent",
+          "samples": [
+            "{item}"
+          ],
+          "slots": [
+            {
+              "name": "item",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{item}"
+              ]
+            }
+          ]
+        }
+      ],
+      "types": []
+    }
+  }
+}

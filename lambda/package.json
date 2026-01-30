@@ -1,0 +1,23 @@
+{
+  "name": "alexa-todoist-shopping",
+  "version": "1.0.0",
+  "description": "Alexa skill for syncing shopping lists with Todoist",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "alexa",
+    "todoist",
+    "shopping"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.86.0",
+    "ask-sdk-s3-persistence-adapter": "^2.14.0",
+    "ask-sdk-dynamodb-persistence-adapter": "^2.14.0",
+    "axios": "^1.6.0"
+  }
+}
